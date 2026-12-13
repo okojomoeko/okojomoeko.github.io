@@ -16,7 +16,7 @@ importers:
         version: 0.9.12(prettier-plugin-astro@1.1.2(prettier@3.10.2))(prettier@3.10.2)(typescript@6.0.3)
       '@astrojs/mdx':
         specifier: ^8.1.6
-        version: 8.1.6(@astrojs/markdown-satteri@0.4.10)(astro@7.4.14(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+        version: 8.1.6(@astrojs/markdown-satteri@0.4.10)(astro@7.4.14(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1))
       '@astrojs/partytown':
         specifier: ^2.1.9
         version: 2.1.9
@@ -37,10 +37,10 @@ importers:
         version: 0.5.20(tailwindcss@4.3.5)
       '@tailwindcss/vite':
         specifier: ^4.3.5
-        version: 4.3.5(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+        version: 4.3.5(vite@8.4.1(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1))
       astro:
         specifier: ^7.4.14
-        version: 7.4.14(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)
+        version: 7.4.14(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)
       astro-icon:
         specifier: ^1.2.0
         version: 1.2.0
@@ -55,11 +55,11 @@ importers:
         specifier: ^1.65.2
         version: 1.65.2
       '@types/node':
-        specifier: ^26.6.11
-        version: 26.6.11
+        specifier: ^26.6.12
+        version: 26.6.12
       lefthook:
-        specifier: ^2.3.1
-        version: 2.3.1
+        specifier: ^2.3.2
+        version: 2.3.2
       prettier:
         specifier: ^3.10.2
         version: 3.10.2
@@ -789,11 +789,8 @@ packages:
   '@types/nlcst@2.0.3':
     resolution: {integrity: sha512-vSYNSDe6Ix3q+6Z7ri9lyWqgGhJTmzRjZRqyq15N0Z/1/UnVsno9G/N40NBijoYx2seFDIl0+B2mgAb9mezUCA==}
 
-  '@types/node@22.20.7':
-    resolution: {integrity: sha512-F/Mcc4pD3YwXQCG50hb8BjB5RmrOere6hge7n2XHf0V8tpkZOVEjwYv9Ql7n0MpMn8Bv7+q12P9w6UHsBm0Sfw==}
-
-  '@types/node@26.6.11':
-    resolution: {integrity: sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ==}
+  '@types/node@26.6.12':
+    resolution: {integrity: sha512-h66s0eBOU3ft10iH445vz5xkINr7pxStqYUwrKDsTPlSFX8cpr95NvPL7//EXRZSWHAS5lhQMp+sRWO5a3teXg==}
 
   '@types/sax@1.2.7':
     resolution: {integrity: sha512-rO73L89PJxeYM3s3pPPjiPgVVcymqU490g0YO5n5By0k2Erzj6tay/4lr1CHAAU4JyOWd1rpQ8bCf6cZfHU96A==}
@@ -1166,63 +1163,63 @@ packages:
     resolution: {integrity: sha512-o+NO+8WrRiQEE4/7nwRJhN1HWpVmJm511pBHUxPLtp0BUISzlBplORYSmTclCnJvQq2tKu/sgl3xVpkc7ZWuQQ==}
     engines: {node: '>=6'}
 
-  lefthook-android-arm64@2.3.1:
-    resolution: {integrity: sha512-HOI7NXb9wgjiqd09oleSCeythyJF5zi4809H7AblRoWJfhgOSQQbqsEE99NM5Mpvk4Ec1DhYub7zhrRy7CH0AQ==}
+  lefthook-android-arm64@2.3.2:
+    resolution: {integrity: sha512-+T3xbchWGBjbyhRbXrrAXDidp7tW1ibp1EU6JXK/vTs02sr+ER747rdPrUxdFP4r+NL+rz4xjRvP4aEOBBjfLg==}
     cpu: [arm64]
     os: [android]
 
-  lefthook-darwin-arm64@2.3.1:
-    resolution: {integrity: sha512-AN9JsOl40I/00ZKUDZMQhi7YzGzEu4gTeAWl6nAeYgg6dJgTu6G4umDdOgLp6KgZhEKG54Nk96fPvTTpMqH91g==}
+  lefthook-darwin-arm64@2.3.2:
+    resolution: {integrity: sha512-vyHGkRY3OlLqa1YhvX6nk9VFD/H2cdJhcfJTh+PME2I0IKkq8s9TMBkrPM4qjArjA9LOtilz9Onr2ys6vbzMcg==}
     cpu: [arm64]
     os: [darwin]
 
-  lefthook-darwin-x64@2.3.1:
-    resolution: {integrity: sha512-VYQwBYqN/f1j5+cqc5tFnkh0hoCVkSA131NZEZFl8mCMiO+Xb/sSmWBR3+OeR+Dd+bxP03+c3FrVwi369AeX8A==}
+  lefthook-darwin-x64@2.3.2:
+    resolution: {integrity: sha512-UDP6bI7uHsrqfL1ysLjjyZCB0oGUKce1P+mHoB0cZm7+z8jsUZFElEXAfXhE4yuZaTYnNY6Or1sML+pcGziiCQ==}
     cpu: [x64]
     os: [darwin]
 
-  lefthook-freebsd-arm64@2.3.1:
-    resolution: {integrity: sha512-N1JD0Ci/m6ic4UBB+9X19ODMhzYw9+ZIJpXzRJUn7oe8DBmJ7nXW+/U2JiCO31g8Q19RobeMOZRijKEl2wuHjg==}
+  lefthook-freebsd-arm64@2.3.2:
+    resolution: {integrity: sha512-kEAA/cgY4ZMR/6dmb1cyk1tIhL8fKhUhV4k8fqtxyJ/4LAAk91f3wi4bJAl4UnDgvREPQl+H1aiUy2wudgXaJA==}
     cpu: [arm64]
     os: [freebsd]
 
-  lefthook-freebsd-x64@2.3.1:
-    resolution: {integrity: sha512-Z1Klq+DXy4NtXLWncdcy99t+vS7qgzASQCC9p5JTYYFygnqwdJq0L0I2ACjxc+UL8dtQtvAU3AlCnS6n2oieag==}
+  lefthook-freebsd-x64@2.3.2:
+    resolution: {integrity: sha512-T7YcRhFR9W99fBzmqpy+8LxVjpvFEm4kDRvKhp5paKHNFO+W1V7gi6mvgFMKTFjeczNrV2/RtN/tv//BsPnUzw==}
     cpu: [x64]
     os: [freebsd]
 
-  lefthook-linux-arm64@2.3.1:
-    resolution: {integrity: sha512-3vB7rmqQFBZ99TVDdgl3Gt70hPtun6m4o4HTg/6Hdr4qNL9Uttd1jKT0shv+Rl5G9OmAq2sDDGU/+mMC/moWyQ==}
+  lefthook-linux-arm64@2.3.2:
+    resolution: {integrity: sha512-JCxi2FsuQJqA5RJdBiVpq54wxahER/UYFedgYM3SmNwsZnQ2W1XHGkfUoTtyO3y95mwIgYECaBp6IXJgWe88HA==}
     cpu: [arm64]
     os: [linux]
 
-  lefthook-linux-x64@2.3.1:
-    resolution: {integrity: sha512-sxhGDfSDvEDuBm2D/6MOjLwkOQfaAgVwUBhVTH+gG/B/ILTWVZoMJ6Js6cH6f8YAxvSEvs/h6fOAYloLC95hyA==}
+  lefthook-linux-x64@2.3.2:
+    resolution: {integrity: sha512-fbXJUTi3RyB2uIcfg4GDssW0f7EmXUMNF6yme5wkhSdAnZdxCUzgfWtV+IHCcILCxpbXa43PH98U78IMttcE+g==}
     cpu: [x64]
     os: [linux]
 
-  lefthook-openbsd-arm64@2.3.1:
-    resolution: {integrity: sha512-ODfScQTsjI5KlmKrxkHclhZ0cUcfAifY8N7b/dPdqoaAfObFaJmyOQBdFryLoY4L8WjZ8IQO2hd94bNYTs1uUA==}
+  lefthook-openbsd-arm64@2.3.2:
+    resolution: {integrity: sha512-Y7KQrlYpctKNA0/x/qGw7qZues/EcAB6e3Mpw8jrkB9MYvVoI4i5jBdpZV9QslI272RMswy3Thxs2F1/D2PO0g==}
     cpu: [arm64]
     os: [openbsd]
 
-  lefthook-openbsd-x64@2.3.1:
-    resolution: {integrity: sha512-8it2a9LWreBHVzubmAF6+czUbJaEPblXGMqwBKEcC7MtIMah9huxXfAsKb1SQ7X4Nl9cSzFRWm2jxrpZEqRCeQ==}
+  lefthook-openbsd-x64@2.3.2:
+    resolution: {integrity: sha512-uiUSLXg0ngm7qSdvvgco7s83ypDne1mu+H7fGhIkQWySsSdmAQASyIR+O0wXeMGDXln5BRx4ugN3xvZoQb66lQ==}
     cpu: [x64]
     os: [openbsd]
 
-  lefthook-windows-arm64@2.3.1:
-    resolution: {integrity: sha512-I9VZqBMVdfjvyrXPia/8vCqme1XyoOL5x1oCRomLzBUe8lPcMiiqfYeCGnikw/bD6nr2/4rF54iUUSgpjuH2fQ==}
+  lefthook-windows-arm64@2.3.2:
+    resolution: {integrity: sha512-+RuD6z3jEyl0iPbZV3ONGfsQTeRHbH4ppvG6CdrHfgjdqRWjmRr9dsS+QKFDsocPHHGOwEBmGuBIXBXUZjRnHQ==}
     cpu: [arm64]
     os: [win32]
 
-  lefthook-windows-x64@2.3.1:
-    resolution: {integrity: sha512-+35Jlu7kRgx7SaunqgtM73YptHEfWCWwb1aap0mhmByzkTdOqEDkT4RGYJfjZOgnPZ/ClItJdnqlIo0UwQaWqw==}
+  lefthook-windows-x64@2.3.2:
+    resolution: {integrity: sha512-VTZbVUJpUJwjwd62qNkx0ogUkPOGxM7hoptBdfsfKKtgZcgrBe9+GBtfHAPZxe1HkQgiyGgoj7scfizjPRm46Q==}
     cpu: [x64]
     os: [win32]
 
-  lefthook@2.3.1:
-    resolution: {integrity: sha512-+qC18Z0Gc/58uuECJSKboCuXV8cumW/9Q5OtlpKnj0+A6e5WvIw0RebfYEKahfEX0VluvfCNU/Gb5E6/8tzFgA==}
+  lefthook@2.3.2:
+    resolution: {integrity: sha512-AuzHEvry4yfRfEndx8TnDaBjfpj9yB1ebmEuM3OPWs/oxrxbUfchcxHsIJyLedvXqnnPQecTW9JMxKOhnjLq1g==}
     hasBin: true
 
   lightningcss-android-arm64@1.33.0:
@@ -1634,9 +1631,6 @@ packages:
 
   uncrypto@0.1.3:
     resolution: {integrity: sha512-Ql87qFHB3s/De2ClA9e0gsnS6zXG27SkTiSJwjCc9MebbfapQfuPzumMIUMi38ezPZVNFcHI9sUIepeQfw8J8Q==}
-
-  undici-types@6.21.0:
-    resolution: {integrity: sha512-iwDZqg0QAGrg9Rav5H4n0M64c3mkR59cJ6wQp+7C4nI0gsmExaedaYLNO44eT4AtBBwjbTiGPMlt2Md0T9H9JQ==}
 
   undici-types@8.9.0:
     resolution: {integrity: sha512-KTDyRTYX8sWmKXAikPHHSyc63CRPETMctyjKFupcC6OBLXT3xsN0e9aF7m+mIXutFWpUXuedtowG7iLOzp0kQg==}
@@ -2059,11 +2053,11 @@ snapshots:
       github-slugger: 2.0.0
       satteri: 0.11.7
 
-  '@astrojs/mdx@8.1.6(@astrojs/markdown-satteri@0.4.10)(astro@7.4.14(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))':
+  '@astrojs/mdx@8.1.6(@astrojs/markdown-satteri@0.4.10)(astro@7.4.14(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1))':
     dependencies:
       '@astrojs/internal-helpers': 0.13.3
       '@astrojs/markdown-satteri': 0.4.10
-      astro: 7.4.14(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)
+      astro: 7.4.14(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)
       es-module-lexer: 3.0.5
 
   '@astrojs/partytown@2.1.9':
@@ -2098,7 +2092,7 @@ snapshots:
       is-docker: 4.0.0
       package-manager-detector: 1.10.0
 
-  '@astrojs/vite-plugin-astro@0.1.4(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))':
+  '@astrojs/vite-plugin-astro@0.1.4(vite@8.4.1(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1))':
     dependencies:
       '@astrojs/compiler-rs': 0.5.3
       '@astrojs/internal-helpers': 0.13.3
@@ -2108,7 +2102,7 @@ snapshots:
       magic-string: 1.4.5
       rolldown: 1.3.4
       smol-toml: 1.9.1
-      vite: 8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)
+      vite: 8.4.1(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)
       zod: 4.6.7
 
   '@astrojs/yaml2ts@0.2.4':
@@ -2580,12 +2574,12 @@ snapshots:
       postcss-selector-parser: 7.2.1
       tailwindcss: 4.3.5
 
-  '@tailwindcss/vite@4.3.5(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))':
+  '@tailwindcss/vite@4.3.5(vite@8.4.1(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1))':
     dependencies:
       '@tailwindcss/node': 4.3.5
       '@tailwindcss/oxide': 4.3.5
       tailwindcss: 4.3.5
-      vite: 8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)
+      vite: 8.4.1(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)
 
   '@tybys/wasm-util@0.10.5':
     dependencies:
@@ -2609,17 +2603,13 @@ snapshots:
     dependencies:
       '@types/unist': 3.0.3
 
-  '@types/node@22.20.7':
-    dependencies:
-      undici-types: 6.21.0
-
-  '@types/node@26.6.11':
+  '@types/node@26.6.12':
     dependencies:
       undici-types: 8.9.0
 
   '@types/sax@1.2.7':
     dependencies:
-      '@types/node': 22.20.7
+      '@types/node': 26.6.12
 
   '@types/unist@3.0.3': {}
 
@@ -2720,14 +2710,14 @@ snapshots:
       '@iconify/types': 2.0.0
       '@iconify/utils': 3.1.8
 
-  astro@7.4.14(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1):
+  astro@7.4.14(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1):
     dependencies:
       '@astrojs/compiler-rs': 0.5.3
       '@astrojs/internal-helpers': 0.13.3
       '@astrojs/markdown-satteri': 0.4.10
       '@astrojs/runtime': 0.1.3
       '@astrojs/telemetry': 3.4.2
-      '@astrojs/vite-plugin-astro': 0.1.4(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+      '@astrojs/vite-plugin-astro': 0.1.4(vite@8.4.1(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1))
       '@capsizecss/unpack': 4.0.1
       '@clack/prompts': 1.9.0
       '@oslojs/encoding': 1.1.0
@@ -2770,12 +2760,12 @@ snapshots:
       unifont: 1.0.3
       unstorage: 1.17.6
       verkit: 0.5.0
-      vite: 8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)
-      vitefu: 1.1.4(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+      vite: 8.4.1(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)
+      vitefu: 1.1.4(vite@8.4.1(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1))
       xxhash-wasm: 1.1.0
       zod: 4.6.7
     optionalDependencies:
-      sharp: 0.35.6(@types/node@26.6.11)
+      sharp: 0.35.6(@types/node@26.6.12)
     transitivePeerDependencies:
       - '@azure/app-configuration'
       - '@azure/cosmos'
@@ -3048,52 +3038,52 @@ snapshots:
 
   kleur@4.1.5: {}
 
-  lefthook-android-arm64@2.3.1:
+  lefthook-android-arm64@2.3.2:
     optional: true
 
-  lefthook-darwin-arm64@2.3.1:
+  lefthook-darwin-arm64@2.3.2:
     optional: true
 
-  lefthook-darwin-x64@2.3.1:
+  lefthook-darwin-x64@2.3.2:
     optional: true
 
-  lefthook-freebsd-arm64@2.3.1:
+  lefthook-freebsd-arm64@2.3.2:
     optional: true
 
-  lefthook-freebsd-x64@2.3.1:
+  lefthook-freebsd-x64@2.3.2:
     optional: true
 
-  lefthook-linux-arm64@2.3.1:
+  lefthook-linux-arm64@2.3.2:
     optional: true
 
-  lefthook-linux-x64@2.3.1:
+  lefthook-linux-x64@2.3.2:
     optional: true
 
-  lefthook-openbsd-arm64@2.3.1:
+  lefthook-openbsd-arm64@2.3.2:
     optional: true
 
-  lefthook-openbsd-x64@2.3.1:
+  lefthook-openbsd-x64@2.3.2:
     optional: true
 
-  lefthook-windows-arm64@2.3.1:
+  lefthook-windows-arm64@2.3.2:
     optional: true
 
-  lefthook-windows-x64@2.3.1:
+  lefthook-windows-x64@2.3.2:
     optional: true
 
-  lefthook@2.3.1:
+  lefthook@2.3.2:
     optionalDependencies:
-      lefthook-android-arm64: 2.3.1
-      lefthook-darwin-arm64: 2.3.1
-      lefthook-darwin-x64: 2.3.1
-      lefthook-freebsd-arm64: 2.3.1
-      lefthook-freebsd-x64: 2.3.1
-      lefthook-linux-arm64: 2.3.1
-      lefthook-linux-x64: 2.3.1
-      lefthook-openbsd-arm64: 2.3.1
-      lefthook-openbsd-x64: 2.3.1
-      lefthook-windows-arm64: 2.3.1
-      lefthook-windows-x64: 2.3.1
+      lefthook-android-arm64: 2.3.2
+      lefthook-darwin-arm64: 2.3.2
+      lefthook-darwin-x64: 2.3.2
+      lefthook-freebsd-arm64: 2.3.2
+      lefthook-freebsd-x64: 2.3.2
+      lefthook-linux-arm64: 2.3.2
+      lefthook-linux-x64: 2.3.2
+      lefthook-openbsd-arm64: 2.3.2
+      lefthook-openbsd-x64: 2.3.2
+      lefthook-windows-arm64: 2.3.2
+      lefthook-windows-x64: 2.3.2
 
   lightningcss-android-arm64@1.33.0:
     optional: true
@@ -3366,7 +3356,7 @@ snapshots:
 
   semver@7.8.6: {}
 
-  sharp@0.35.6(@types/node@26.6.11):
+  sharp@0.35.6(@types/node@26.6.12):
     dependencies:
       '@img/colour': 1.1.0
       detect-libc: 2.1.2
@@ -3397,7 +3387,7 @@ snapshots:
       '@img/sharp-win32-arm64': 0.35.6
       '@img/sharp-win32-ia32': 0.35.6
       '@img/sharp-win32-x64': 0.35.6
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
     optional: true
 
   shiki@4.6.1:
@@ -3415,7 +3405,7 @@ snapshots:
 
   sitemap@10.0.0:
     dependencies:
-      '@types/node': 22.20.7
+      '@types/node': 26.6.12
       '@types/sax': 1.2.7
       sax: 1.6.1
 
@@ -3502,8 +3492,6 @@ snapshots:
 
   uncrypto@0.1.3: {}
 
-  undici-types@6.21.0: {}
-
   undici-types@8.9.0: {}
 
   undici@8.14.1: {}
@@ -3573,7 +3561,7 @@ snapshots:
       '@types/unist': 3.0.3
       vfile-message: 4.0.4
 
-  vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1):
+  vite@8.4.1(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -3581,15 +3569,15 @@ snapshots:
       rolldown: 1.3.4
       tinyglobby: 0.2.17
     optionalDependencies:
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
       fsevents: 2.3.3
       jiti: 2.7.0
       napi-windows-process-start-time: 0.1.0
       yaml: 2.9.1
 
-  vitefu@1.1.4(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)):
+  vitefu@1.1.4(vite@8.4.1(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)):
     optionalDependencies:
-      vite: 8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)
+      vite: 8.4.1(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)
 
   volar-service-css@0.0.71(@volar/language-service@2.4.33(typescript@6.0.3)):
     dependencies:
